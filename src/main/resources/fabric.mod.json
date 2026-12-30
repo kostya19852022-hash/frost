@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "frostvisuals",
+  "version": "1.0.0",
+  "name": "Frost Visuals",
+  "description": "Client-side visual effects and HUD. Menu: Right Alt.",
+  "environment": "client",
+  "entrypoints": { "client": ["frost.FrostVisuals"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
